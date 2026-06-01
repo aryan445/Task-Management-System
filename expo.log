@@ -1,0 +1,11 @@
+
+> litscene@1.0.0 start
+> expo start --lan
+
+env: load .env
+env: export EXPO_PUBLIC_INSFORGE_ANON_KEY EXPO_PUBLIC_INSFORGE_URL
+Starting project at C:\Users\chaud\OneDrive\Desktop\LitScene
+Starting Metro Bundler
+
+Waiting on http://localhost:8081
+Logs for your project will appear below.

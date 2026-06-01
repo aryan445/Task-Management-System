@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "LitScene",
+    "slug": "litscene",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "litscene",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#111827"
+      }
+    }
+  }
+}
